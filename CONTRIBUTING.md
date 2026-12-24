@@ -15,11 +15,13 @@ Commercial tools are welcome if they meet the same bar. If you work on the proje
 ## How to add an entry
 
 1. Search the list and the open pull requests to check that it is not already there.
-2. Add one line to the section that fits best:
+2. Add one line to the section for the engineer who would use it. Sections follow the job, not the technology, so an MCP server for a PLC goes under PLC, Controls and SCADA:
 
    ```markdown
-   - [Name](https://link) - What it does, in one factual sentence.
+   - [Name](https://link) `MCP` - What it does, in one factual sentence.
    ```
+
+   Add `MCP` if it includes an MCP server, and `Commercial` if it is a vendor's product rather than an open project. Leave tags off otherwise.
 
 3. Link to the repository for open-source projects and to the product page for commercial ones. Do not use tracking or referral links.
 4. Describe what the tool does and which software it works with. Leave out marketing words such as "best" or "revolutionary".
