@@ -46,6 +46,7 @@ Describe, scan, or sketch a part and get editable geometry back.
 - [text-to-cad](https://github.com/earthtojake/text-to-cad) - Agent plugin and CLI for designing physical products with AI, where the agent writes and runs Python CAD scripts.
 - [mesh2cad](https://github.com/emirmrkaljevic/mesh2cad) `MCP` - Converts STL, OBJ, and PLY meshes of simple mechanical parts into STEP files and editable CadQuery, OpenSCAD, and FreeCAD scripts; also runs as an MCP server.
 - [Intuition CAD](https://github.com/maxhersc/intuition-cad) `MCP` - Local MCP server that lets coding agents such as Claude Code, Cursor, and Codex design parametric parts and assemblies in a FreeCAD-based kernel, then measure, simulate, and check them; exports STEP, STL, and 3MF.
+- [TellCAD](https://tellcad.com/) `Commercial` - AI parametric CAD in the browser from idea to buildable design, producing OpenCascade B-rep models with sliders, technical drawings, cut lists, STEP/3MF/DXF export, and collaborative drafts and releases.
 - [Boltbird](https://boltbird.ai/) `MCP` `Commercial` - Drafts 3D models, wiring diagrams, and BOMs from a short brief. Made by the maintainers of this list.
 
 ### Connect AI to Your CAD
