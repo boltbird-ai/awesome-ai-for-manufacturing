@@ -88,6 +88,7 @@ Generate, route, or review a board, or connect an assistant to your EDA program.
 - [KiCad](https://github.com/KiCad/kicad-source-mirror) - Free, open-source electronics design suite (GitHub mirror of the official GitLab repository).
 - [atopile](https://github.com/atopile/atopile) - Design circuit boards with code, with reuse, validation, and version control.
 - [tscircuit](https://github.com/tscircuit/tscircuit) - Create real electronics with TypeScript and React.
+- [BetterSPICE](https://github.com/arwidcool/BetterSPICE) `MCP` - Free, open-source circuit simulator with a live voltage display; imports from KiCad, EasyEDA, and LTspice, and includes an MCP server so AI agents can check circuit behavior.
 
 ## Simulation and Analysis
 
@@ -111,6 +112,7 @@ Learn from simulation data to predict results faster.
 
 - [PLC Assist](https://www.plc-assist.com/) `Commercial` - AI coding agent for PLC programming that works with CODESYS and Beckhoff TwinCAT.
 - [TIA Portal Openness MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) `MCP` - Drive Siemens TIA Portal (STEP 7, WinCC Unified) from an MCP client to create projects, generate PLC and HMI code, and compile.
+- [TIA Portal MCP Workbench](https://github.com/asckye/TIA_Portal_MCP_Workbench) `MCP` - MCP server for Siemens PLC and HMI work across TIA Portal V14 SP1, V15.1, and V16 to V21, with write previews, approvals, and audit logs.
 - [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) `MCP` - MCP server that lets an AI read, write, compile, and simulate Structured Text in CODESYS V3.5 projects.
 - [OPCUA-MCP](https://github.com/IndustriAgents/OPCUA-MCP) `MCP` - Read OPC UA data from industrial systems with an AI agent; includes a local simulator.
 
