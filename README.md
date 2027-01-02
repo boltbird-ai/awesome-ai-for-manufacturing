@@ -114,6 +114,7 @@ Learn from simulation data to predict results faster.
 - [TIA Portal Openness MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) `MCP` - Drive Siemens TIA Portal (STEP 7, WinCC Unified) from an MCP client to create projects, generate PLC and HMI code, and compile.
 - [TIA Portal MCP Workbench](https://github.com/asckye/TIA_Portal_MCP_Workbench) `MCP` - MCP server for Siemens PLC and HMI work across TIA Portal V14 SP1, V15.1, and V16 to V21, with write previews, approvals, and audit logs.
 - [CODESYS MCP Toolkit](https://github.com/johannesPettersson80/codesys-mcp-toolkit) `MCP` - MCP server that lets an AI read, write, compile, and simulate Structured Text in CODESYS V3.5 projects.
+- [mcptoolkit-for-codesys](https://github.com/zbest1000/mcptoolkit-for-codesys) `MCP` - MCP server that lets an AI agent write, build and simulate ST, ladder, FBD and SFC programs in CODESYS V3.5.
 - [OPCUA-MCP](https://github.com/IndustriAgents/OPCUA-MCP) `MCP` - Read OPC UA data from industrial systems with an AI agent; includes a local simulator.
 
 ### Runtimes, Protocols and HMI
