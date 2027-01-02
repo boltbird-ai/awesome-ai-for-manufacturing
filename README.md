@@ -67,6 +67,7 @@ Scriptable CAD suits AI agents, because code is something they can write, versio
 - [CadQuery](https://github.com/CadQuery/cadquery) - Python parametric CAD scripting framework built on Open CASCADE.
 - [build123d](https://github.com/build123d/build123d) - Python CAD programming library with a builder-style API, popular as a target for AI-generated models.
 - [OpenSCAD](https://github.com/openscad/openscad) - The programmer's solid 3D CAD modeler.
+- [Arc](https://github.com/Archee-Studio/arc) `MCP` - Text language for mechanical parts that checks units, fits, and stated rules, then writes PDF, DXF, and DWG drawings, STEP files, and a parts list.
 - [FreeCAD](https://github.com/FreeCAD/FreeCAD) - Free, open-source, cross-platform parametric 3D modeler with Python scripting.
 - [Open CASCADE Technology (OCCT)](https://github.com/Open-Cascade-SAS/OCCT) - Open-source platform for 3D CAD, CAM, and CAE, and the geometry kernel under many open-source CAD tools.
 
